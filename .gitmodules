@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/chi-raag/chi-raag.r-universe.dev
 	branch = HEAD
+[submodule "predlimma"]
+	path = predlimma
+	url = https://github.com/chi-raag/predlimma
